@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "slug": "quick-memo",
+      "title": "クイックメモ",
+      "description": "思いついたアイデアやタスクをサッと残せるスマホ向けメモ帳（自動保存・チェックリスト対応）",
+      "icon": "📝",
+      "accent": "#38bdf8",
+      "category": "ツール",
+      "createdAt": "2026-12-25"
+    }
+  ]
+}
